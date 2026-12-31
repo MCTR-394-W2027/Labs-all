@@ -1,12 +1,16 @@
-MCTR 394 Lab 1
+# MCTR 394 Lab 1
 
 Intro to Labs; Linux Exceptions, IRQs, ISRs, and LLDB
 
 Lab documentation found in _docs_ folder.
 
-# C/C++ lab or assignment template
+<remove>
+## C/C++ lab or assignment template
 
 A generic C/C++ lab and assignment template using **CMake** and **GoogleTest (GTest)**.
+
+_Remove the lines between <remove> and <\remove> inclusive._
+<\remove>
 
 ## Build & Run
 
